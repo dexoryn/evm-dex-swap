@@ -4,7 +4,7 @@ EVM-Dex Swap is a fully decentralized exchange (DEX) platform designed to suppor
 
 ## Contact
 
-If you have any question, contact here: [Telegram](https://t.me/shiny0103) | [Twitter](https://x.com/0xTan1319)
+If you have any question, contact here: [Telegram](https://t.me/Rust0x_726) 
 
 
 
